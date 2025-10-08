@@ -1,0 +1,152 @@
+python3 launch_analyzer.py(USE THIS TO RUN THE PROGRAM)
+
+# 🚦 Advanced Traffic Fingerprinting Analyzer
+
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/anoshmishra/advanced-traffic-fingerprinting-analyzer/ci.yml?branch=main)](https://github.com/anoshmishra/advanced-traffic-fingerprinting-analyzer/actions)
+
+An advanced toolkit for **encrypted traffic fingerprinting analysis**, combining **GUI visualization**, **machine learning models**, and **network security tools** to study, detect, and simulate encrypted flow behaviors.
+
+---
+
+## ✨ Features
+
+- 🔍 Encrypted flow **metadata extraction**
+- 📊 **Visualization dashboard** (interactive GUI)
+- 🤖 **ML/DL integration** (scikit-learn, XGBoost, TensorFlow, PyTorch)
+- 🌐 **Network condition simulation** & security modules (Scapy, Nmap, Paramiko)
+- 📑 **Report generation** in PDF/HTML
+- 🛠️ Configurable & extensible pipeline
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/anoshmishra/advanced-traffic-fingerprinting-analyzer.git
+cd advanced-traffic-fingerprinting-analyzer
+pip install -r requirements.txt
+
+
+# ============================================================================
+# ENCRYPTED TRAFFIC FINGERPRINTING ANALYZER - REQUIREMENTS
+# ============================================================================
+
+# ============================================================================
+# CORE GUI FRAMEWORK
+# ============================================================================
+customtkinter>=5.2.0
+tkinter-tooltip>=2.2.0
+Pillow>=9.0.0
+
+# ============================================================================
+# DATA SCIENCE & MACHINE LEARNING
+# ============================================================================
+numpy>=1.21.0
+pandas>=1.4.0
+scikit-learn>=1.1.0
+scipy>=1.8.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+joblib>=1.1.0
+xgboost>=1.6.0
+
+# ============================================================================
+# DEEP LEARNING (OPTIONAL - for advanced ML models)
+# ============================================================================
+tensorflow>=2.10.0
+torch>=1.12.0
+torchvision>=0.13.0
+transformers>=4.21.0
+
+# ============================================================================
+# NETWORK ANALYSIS & SECURITY
+# ============================================================================
+scapy>=2.4.5
+python-nmap>=0.7.1
+requests>=2.28.0
+urllib3>=1.26.0
+httpx>=0.23.0
+paramiko>=2.11.0
+selenium>=4.4.0
+websockets>=10.3
+
+# ============================================================================
+# WEB SCRAPING & PARSING
+# ============================================================================
+beautifulsoup4>=4.11.0
+lxml>=4.8.0
+html5lib>=1.1
+
+# ============================================================================
+# CRYPTOGRAPHY & SECURITY
+# ============================================================================
+cryptography>=3.4.0
+pycryptodome>=3.15.0
+hashlib-compat>=1.0.0
+
+# ============================================================================
+# CONFIGURATION & DATA HANDLING
+# ============================================================================
+pyyaml>=6.0
+toml>=0.10.0
+configparser>=5.3.0
+python-dateutil>=2.8.0
+pathlib2>=2.3.0
+
+# ============================================================================
+# REPORT GENERATION & VISUALIZATION
+# ============================================================================
+jinja2>=3.1.0
+reportlab>=3.6.0
+weasyprint>=57.0
+markdown>=3.4.0
+plotly>=5.10.0
+
+# ============================================================================
+# PROGRESS BARS & UI UTILITIES
+# ============================================================================
+tqdm>=4.64.0
+colorama>=0.4.5
+rich>=12.5.0
+
+# ============================================================================
+# FILE HANDLING & UTILITIES
+# ============================================================================
+python-magic>=0.4.27
+openpyxl>=3.0.10
+xlsxwriter>=3.0.3
+
+# ============================================================================
+# NETWORK PACKET ANALYSIS
+# ============================================================================
+pyshark>=0.4.6
+dpkt>=1.9.8
+netaddr>=0.8.0
+
+# ============================================================================
+# API & HTTP CLIENTS
+# ============================================================================
+aiohttp>=3.8.0
+asyncio>=3.4.3
+concurrent-futures>=3.1.1
+
+# ============================================================================
+# DEVELOPMENT & TESTING (OPTIONAL)
+# ============================================================================
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.950
+jupyter>=1.0.0
+ipython>=8.4.0
+
+# ============================================================================
+# VULNERABILITY SCANNING INTEGRATIONS
+# ============================================================================
+python-whois>=0.7.3
+dnspython>=2.2.0
+shodan>=1.28.0
